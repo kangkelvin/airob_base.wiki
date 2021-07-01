@@ -22,9 +22,8 @@ Useful optional extensions:
 2. Better Comments `aaron-bond.better-comments`
 3. Code Spell Checker `streetsidesoftware.code-spell-checker`
 4. Kite AutoComplete AI Code `kiteco.kite`
-5. Markdown All in One `yzhang.markdown-all-in-one`
-6. Live Share Extension Pack `ms-vsliveshare.vsliveshare-pack`
-7. Code Runner `formulahendry.code-runner`
-8. Python Type Hint `njqdev.vscode-python-typehint`
-9. Remote - SSH `ms-vscode-remote.remote-ssh`
-10. C++ Helper `amiralizadeh9480.cpp-helper`
+5. Live Share Extension Pack `ms-vsliveshare.vsliveshare-pack`
+6. Code Runner `formulahendry.code-runner`
+7. Python Type Hint `njqdev.vscode-python-typehint`
+8. Remote - SSH `ms-vscode-remote.remote-ssh`
+9. C++ Helper `amiralizadeh9480.cpp-helper`
