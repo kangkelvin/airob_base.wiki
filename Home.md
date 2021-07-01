@@ -27,3 +27,6 @@ Useful optional extensions:
 7. Python Type Hint `njqdev.vscode-python-typehint`
 8. Remote - SSH `ms-vscode-remote.remote-ssh`
 9. C++ Helper `amiralizadeh9480.cpp-helper`
+
+Useful Macros to add:
+`#define AIROB_WARN_UNUSED_RESULT __attribute__((warn_unused_result))`
